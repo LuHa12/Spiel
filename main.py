@@ -3,11 +3,12 @@ import pygame
 pygame.init()
 
 # Fenster
-RESOLUTION = (1024, 768)
+RESOLUTION = WIDTH, HEIGHT = (1024, 768)
 screen = pygame.display.set_mode(RESOLUTION)
 
 # Player
-player = pygame.Rect(0, 0, 100, 100)
+playerW, playerH = 50,  50
+player = pygame.Rect((WIDTH-playerW)//2, (HEIGHT-playerH)//2, playerW, playerH)
 
 # Game loop
 while True:
