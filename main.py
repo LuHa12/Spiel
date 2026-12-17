@@ -4,10 +4,10 @@ pygame.init()
 
 # Fenster
 RESOLUTION = (1024, 768)
-fenster = pygame.display.set_mode(RESOLUTION)
+screen = pygame.display.set_mode(RESOLUTION)
 
 # Player
-Player = pygame.Rect(0, 0, 100, 100)
+player = pygame.Rect(0, 0, 100, 100)
 
 # Game loop
 while True:
@@ -18,8 +18,8 @@ while True:
             exit()
         
         # Rendern
-        fenster.fill("red")
-
+        screen.fill("red")
+        pygame.draw.rect(screen, "purple", player)
         pygame.display.flip()
 
 
